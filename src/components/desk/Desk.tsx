@@ -423,7 +423,7 @@ function PanelBody({ open, data, note, setNote, workIndex, setWorkIndex, termina
       <>
         {heading("Hi, I'm Ali.")}
         <p>I&apos;m a software engineer in Lahore. I build web and mobile apps, from the interface to the API.</p>
-        <p>At Ripeseed.io, I work on Brava Roof Tile&apos;s roofing platform: the proposal editor and the code that works out its money.</p>
+        <p>At Ripeseed.io, I lead Brava Pro Portal, Brava Roof Tile&apos;s roofing platform.</p>
         <p>Alongside client work, I build apps like Tally Stick and FitKraft, often for handling money or working offline.</p>
         <Link href="/about" className="dk-more">More about me <ArrowRight aria-hidden /></Link>
       </>

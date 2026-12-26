@@ -16,20 +16,25 @@ export default async function Home() {
     <>
       <div className="hm-col">
         <section className="hm-sec hm-hero" aria-labelledby="hero-title">
-          <p className="hm-kicker">Product engineer · Lahore</p>
-          <h1 id="hero-title">I build apps where the numbers <em>have to add&nbsp;up</em>.</h1>
+          <p className="hm-kicker">
+            Full-stack product engineer · Remote from Lahore
+            <span className="hm-open"><span className="hm-now-dot" aria-hidden />Open to roles</span>
+          </p>
+          <h1 id="hero-title">Fewer manual steps for your team. <em>More reasons for customers to come&nbsp;back.</em></h1>
           <p className="hm-bio">
-            At <b>Ripeseed.io</b> I work on Brava Pro Portal, a roofing platform for contractors.
-            I also build web and mobile apps for clients and myself, from payment checkouts to shared expenses.
+            Teams I&apos;ve worked with cut a three-day task to seven minutes and raised repeat orders by 25%.
+            Five years across web and mobile, for companies and clients in the US, Africa and Pakistan.
+            Open to remote roles and new client projects, and I work your hours.
           </p>
           <div className="hm-actions">
             <a href="#work" className="hm-btn hm-btn-primary">See my work <ArrowDown aria-hidden /></a>
-            <a href="#blog" className="hm-btn">Read the blog</a>
+            <a href="#contact" className="hm-btn">Get in touch</a>
+            <a href="/cv.pdf" className="hm-btn">Resume</a>
           </div>
         </section>
 
         <section className="hm-sec" id="work" aria-labelledby="work-title">
-          <SectionHead id="work-title" kicker="Work" title="What I built, and which part was mine" more={{ href: "/work", label: "All projects" }} />
+          <SectionHead id="work-title" kicker="Work" title="Recent work, and what it changed" more={{ href: "/work", label: "All projects" }} />
           <Flagship />
           <ProjectCards items={otherProjects.slice(0, 3)} />
         </section>
