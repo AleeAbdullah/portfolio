@@ -7,7 +7,7 @@ draft: false
 cover: ledger
 ---
 
-Tally Stick is a shared-expenses app I've been building on my own since August 2026. It was called Hissab until November 2026. It's built with React Native and Expo on the phone, NestJS and PostgreSQL behind it. You record who paid for dinner and who owes what, and settle up later. Tally Stick never moves money. Settlements happen outside the app, in cash or by bank transfer, and Tally Stick records them.
+Tally Stick is a shared-expenses app I've been building on my own since August 2026. It's built with React Native and Expo on the phone, NestJS and PostgreSQL behind it. You record who paid for dinner and who owes what, and settle up later. Tally Stick never moves money. Settlements happen outside the app, in cash or by bank transfer, and Tally Stick records them.
 
 This post is about one decision: balances are never stored, only summed from history. It started with a table I designed on day one and deleted eight days later, and it shaped how edits and realtime updates work.
 

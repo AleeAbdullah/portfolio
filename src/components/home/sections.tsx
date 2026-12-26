@@ -5,7 +5,7 @@ import type { Entry } from "@/src/lib/content";
 import { formatDate } from "@/src/lib/content";
 import { email, experiences, projects, type PortfolioProject } from "@/src/lib/portfolioData";
 import Disclosure from "./Disclosure";
-import Reveal from "./Reveal";
+import FlagshipStages from "./FlagshipStages";
 
 export { email };
 export const [flagship, ...otherProjects] = projects;
@@ -130,32 +130,16 @@ export function Flagship({ level = 3 }: { level?: 2 | 3 }) {
   const Title = level === 2 ? "h2" : "h3";
   return (
     <article className="hm-flag">
-      <div className="hm-flag-body">
-        <p className="hm-meta">Team project · Ripeseed.io · 2025 — now</p>
-        <Title className="hm-flag-title">{flagship.title}</Title>
-        <p>{flagship.description}</p>
-        <p><strong>My part:</strong> frontend development, including the proposal editor, and the backend that calculates proposal amounts.</p>
-        <Reveal label="My contribution in detail">
-          <ProjectDetails project={flagship} />
-          <div className="hm-doc">
-            <div className="hm-doc-sheet">
-              <div className="hm-doc-head"><b>Sample proposal</b><span>Illustrative figures</span></div>
-              {[["Shingles", "$8,640"], ["Underlayment", "$1,920"], ["Ridge cap", "$760"], ["Labor", "$6,400"]].map(([item, cost]) => <div key={item} className="hm-doc-row"><span>{item}</span><span>{cost}</span></div>)}
-              <div className="hm-doc-total"><span>Total</span><b>$17,720</b></div>
-              <div className="hm-doc-file">→ proposal.pdf</div>
-            </div>
-          </div>
-        </Reveal>
-      </div>
-      <div className="hm-platform">
-        <p className="hm-meta">Inside the portal</p>
-        <ol className="hm-platform-flow">
-          <li><b>Roof measurements</b><span>Reports and in-house measurement tools</span></li>
-          <li><b>Material estimates</b><span>Quantities, waste and product coverage</span></li>
-          <li><b>Supplier pricing</b><span>Separate priced versions of the material list</span></li>
-          <li><b>Customer proposals</b><span>Branded pages, templates and PDF exports</span></li>
-        </ol>
-      </div>
+      <header className="hm-flag-head">
+        <div>
+          <p className="hm-meta">Ripeseed.io · Aug 2025 — now</p>
+          <Title className="hm-flag-title">{flagship.title}</Title>
+          <p className="hm-flag-desc">{flagship.description}</p>
+          <p className="hm-flag-role">I lead development, including the AI that reads roof reports and emailed quotes and mocks up roofs from photos.</p>
+        </div>
+        <p className="hm-flag-stat"><b>3 days → 7 min</b><span>to work out a job&apos;s materials, by Brava&apos;s own count.</span></p>
+      </header>
+      <FlagshipStages post={flagship.post} />
     </article>
   );
 }
@@ -165,7 +149,7 @@ export function Bio() {
   return (
     <>
       <p>I&apos;m a product engineer in Lahore. I took my first paid project on Upwork in 2021 and spent the next three years building web and mobile apps for small businesses, usually from the first call to deployment. That&apos;s how I ended up doing both the interface and the API. I still take on client projects alongside my full-time job: since 2025 that&apos;s been a CPR instructor&apos;s course checkout, a marketplace app that pays several sellers from one Paystack checkout, and a crypto token sale checkout.</p>
-      <p>In December 2024 I joined Tech Grus to build restaurant ordering in Next.js and Firebase. Since August 2025 I&apos;ve been at <strong>Ripeseed.io</strong>, on a small team building a roofing platform for Brava Roof Tile. I work mostly on the frontend, and my part is the proposal: the editor contractors use to send branded PDFs, and the code that works out its money.</p>
+      <p>In December 2024 I joined Tech Grus to build restaurant ordering in Next.js and Firebase. Since August 2025 I&apos;ve built Brava Pro Portal at <strong>Ripeseed.io</strong>, where I joined as a frontend developer and lead the project now.</p>
       <p>Outside work I build apps like Tally Stick and FitKraft, usually ones that handle money or have to keep working offline. The blog has the long version of how they work; field notes have the bugs.</p>
     </>
   );
